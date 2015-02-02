@@ -4,7 +4,7 @@ This tool provides a method to remotely control many operational aspects of at T
 
 An extension (dll) is required to augment the existing REST API functions to provide a more robust set of capabilities used to manage the server. The dll must be placed in the plugin folder similar to all other TShock plugins.
 
-##Getting Started
+###Getting Started
 
 The zip download must be extracted into a folder of your choice from which you will run the tool. A subfolder will be created name "resources" which contain various helper files for the tool. The file ExtraAdminRESTAPI.dll must be manually copied into the server's TShock ServerPlugins folder. A restart of the server will allow the new .dll file to be recognized.
 
