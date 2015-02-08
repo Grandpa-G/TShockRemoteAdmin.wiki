@@ -1,0 +1,1 @@
+Copyright 2015 R G Consulting, Inc.
