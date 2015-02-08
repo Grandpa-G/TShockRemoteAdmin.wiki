@@ -18,12 +18,14 @@ To enable the REST API find the following lines in the config.json file (choose 
 
 Change the "false" to "true" and restart the server.
 
+###Java Requirement#
 To start the remote Admin tool, you must have java installed on the same machine. The version of java must be at least version 7. You may check your version by opening a command level (terminal) windows and typing
 
 java -version
 
 The second digit indicates the version level referenced.
 
+###Starting the Remote Admin tool#
 To start the Remote Admin tool, open a command level window, navigate to the folder where you unzipped the files and enter the following command -
 
 java -jar TShockAdmin.jar
