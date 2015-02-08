@@ -1,4 +1,3 @@
 ###Getting Started#
 The first task is to establish a connection to your TShock server. Click on the "Settings" tab (see below) to enter the userid/password and server identification necessary for the tool to connect. The userid/password must be a registered user with sufficient permissions to allow this tool to operate. You can test the connection by clicking on the "Login" button. Once you have confirmed your credentials are valid, they you may save these as the defaults ("Save Defaults" button) to be used each time you invoke the Remote Admin tool. You may also clear out the credentials if you choose via the "Clear Defaults" button.
-![Settings Tab](https://www.dropbox.com/s/85ky7lyodm6jsu6/TShockAdmin.zip?dl=0)
-![](https://www.dropbox.com/s/85ky7lyodm6jsu6/TShockAdmin.zip?dl=0)
+![Settings Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Settings-Tab.png)
