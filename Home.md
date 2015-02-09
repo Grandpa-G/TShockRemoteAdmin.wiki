@@ -30,3 +30,8 @@ To start the Remote Admin tool, open a command level window, navigate to the fol
 
 java -jar TShockAdmin.jar
 
+For users on Ubuntu (an possibly any other Unix derivative), there is a possible problem with a missing Tahoma font family. The issue does not effect the functionality of the tool, however many of the labels/strings will not fit properly on the screen. A temporary workaround is to use a modified java command line to include a more appropriate font family that will closely resemble the Tahoma fonts. Any font name can be used in the following line where "Serif" is now shown.
+
+java -Dswing.aatext=true -Dswing.plaf.metal.controlFont=Serif -Dswing.plaf.metal.userFont=Serif -jar TShockAdmin.jar
+
+
