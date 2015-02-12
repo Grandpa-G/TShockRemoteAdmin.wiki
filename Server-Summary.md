@@ -1,1 +1,1 @@
-![Server Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Server-Tab.png)
+c
