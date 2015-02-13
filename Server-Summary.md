@@ -6,4 +6,4 @@ The list of players will show any active players currently in the server. The Ni
 
 The Server tab may be refreshed by clicking on the Refresh icon in the top left corner.
 
-To be able to see server information, the administrator using this tool must first log in with a valid server id that has the necessary permissions. The credentials are maintained in the Settings tab window.
+To be able to see server information, the administrator using this tool must first log in with a valid server id that has the necessary permissions. The credentials are maintained in the [Settings Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Settings-Tab) window.
