@@ -37,7 +37,7 @@ java -Dswing.aatext=true -Dswing.plaf.metal.controlFont=Serif -Dswing.plaf.metal
 
 ####**Links**#
 [Download](https://www.dropbox.com/s/85ky7lyodm6jsxxxxxu6/TShockAdmin.zip?dl=0) | 
-[Source](https://github.com/Grandpa-G/TShockRemoteAdmin.git)
+[Source](https://github.com/Grandpa-G/TShockRemoteAdmin.git) | 
 [Wiki Documentation](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki)
 
 ####**Changelog**#
