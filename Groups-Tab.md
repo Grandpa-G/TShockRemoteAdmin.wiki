@@ -1,0 +1,1 @@
+![Groups Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Groups-Tab.png)
