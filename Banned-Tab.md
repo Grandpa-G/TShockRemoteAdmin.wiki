@@ -1,0 +1,1 @@
+![Banned Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Banned-Tab.png)
