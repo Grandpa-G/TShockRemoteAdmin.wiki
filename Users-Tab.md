@@ -4,6 +4,8 @@ The Users tab will list user accounts on the TShock server if the Server Side Ch
 
 Selecting a user by clicking on the user will enable the Inventory and Equipment tabs if the user has any inventory. New users will not be have the Inventory and Equipment tabs enabled since they have no inventory to edit. If a player currently on the system is logged in with one of the users in the list, the inventory may be viewed but not saved.
 
+A player's local inventory file (.plr) may be imported into the SSC inventory by clicking on the Import button. A file chooser will be presented to select a .plr file of choice. All of the inventory items and colors will replace the currently displayed user's inventory. Saving the inventory will then effectively transfer a players local inventory to the server's inventory.
+
 Also selecting any user will show the permissions that the has been given.
 
 Any list may be sorted by clicking on the column of the table desired.
