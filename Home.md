@@ -49,7 +49,7 @@ The validation process for selecting items to be put in speciality slots, i.e. a
 
 
 ####**Thanks**#
-I want to especially thank member Zaicon for the exception help in testing and making suggestions resulting in the finished product as it is released today.
+I want to especially thank member Zaicon for the exceptional help in testing and making suggestions resulting in the finished product as it is released today.
 
 
 ####**A personal message**#
