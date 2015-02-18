@@ -4,6 +4,6 @@ The server SSCConfig.json file may be edited and resave through this tab. The fo
 
 Any list may be sorted by clicking on the column of the table desired.
 
-The Server tab may be refreshed by clicking on the Refresh icon in the top left corner.
+The SSCConfig.json tab may be refreshed by clicking on the Refresh icon in the top left corner.
 
 [Back to Main Summary](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Remote-Admin-Overview)
