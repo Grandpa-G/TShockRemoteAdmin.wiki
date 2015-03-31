@@ -37,8 +37,8 @@ java -Dswing.aatext=true -Dswing.plaf.metal.controlFont=Serif -Dswing.plaf.metal
 
 ####**Links**#
 [Download](https://www.dropbox.com/s/sqwjwtd7w6h6n0z/TShockAdmin.zip?dl=0) | 
-[Source](https://github.com/Grandpa-G/TShockRemoteAdmin.git) | 
-[Wiki Documentation](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Remote-Admin-Overview)
+[Source](https://github.com/Grandpa-G/RemoteAdminConsole) | 
+[Wiki Documentation](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
 
 ####**Changelog**#
 Version 3.3.1 is the starting platform for this tool. The dll is starting with version 3.3.3.1
